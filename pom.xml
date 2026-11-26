@@ -109,22 +109,7 @@
             <dependency>
                 <groupId>org.chenile.orchestrator.process</groupId>
                 <version>${chenile.process.management}</version>
-                <artifactId>trigger-api</artifactId>
-            </dependency>
-            <dependency>
-                <groupId>org.chenile.orchestrator.process</groupId>
-                <version>${chenile.process.management}</version>
                 <artifactId>trigger-service</artifactId>
-            </dependency>
-            <dependency>
-                <groupId>org.chenile.orchestrator.process</groupId>
-                <version>${chenile.process.management}</version>
-                <artifactId>crontab-api</artifactId>
-            </dependency>
-            <dependency>
-                <groupId>org.chenile.orchestrator.process</groupId>
-                <version>${chenile.process.management}</version>
-                <artifactId>crontab-service</artifactId>
             </dependency>
             <dependency>
                 <groupId>org.chenile.cconfig</groupId>
