@@ -367,6 +367,12 @@
 
             <dependency>
                 <groupId>org.chenile</groupId>
+                <artifactId>chenile-query-composer</artifactId>
+                <version>${chenile.query.workflow.blueprints.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.chenile</groupId>
                 <artifactId>chenile-query-controller</artifactId>
                 <version>${chenile.query.workflow.blueprints.version}</version>
             </dependency>
